@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a0e">
+<meta name="description" content="Meet the players of Burma Team — a Myanmar esports community.">
+<title>BURMA TEAM | Official</title>
+<style>
+:root{--bg:#08090d;--panel:#11131a;--red:#e32636;--muted:#a5a7b0;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:rgba(8,9,13,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1150px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:900;letter-spacing:2px;font-size:18px} .brand span{color:var(--red)}
+nav a{color:#ddd;text-decoration:none;margin-left:18px;font-size:13px;font-weight:bold} nav a:hover{color:var(--red)}
+.hero{min-height:420px;padding:85px 20px 70px;text-align:center;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,rgba(227,38,54,.28),transparent 55%),linear-gradient(135deg,#12141b,#08090d 65%)}
+.hero:before,.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(227,38,54,.22);transform:rotate(45deg)}
+.hero:before{left:-260px;top:20px} .hero:after{right:-260px;bottom:-220px}
+.hero-inner{position:relative;z-index:1;max-width:800px}
+.flag{font-size:28px;margin-bottom:14px} .eyebrow{color:#ff6874;font-size:12px;letter-spacing:5px;font-weight:800}
+h1{font-size:clamp(42px,9vw,86px);margin:12px 0;letter-spacing:3px;line-height:1} h1 span{color:var(--red)}
+.hero p{color:#c4c5cb;line-height:1.7;max-width:600px;margin:18px auto 26px}
+.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:14px 22px;border-radius:4px;font-weight:900;letter-spacing:1px;box-shadow:0 8px 28px rgba(227,38,54,.22)}
+.stats{max-width:900px;margin:-28px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 18px}
+.stat{background:#151720;border:1px solid var(--line);padding:18px;text-align:center;border-radius:8px} .stat strong{display:block;font-size:27px;color:#fff} .stat span{font-size:11px;color:var(--muted);letter-spacing:2px}
+section{max-width:1150px;margin:auto;padding:70px 20px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px} .section-head h2{font-size:30px;margin:0;letter-spacing:1px} .section-head h2 span{color:var(--red)} .section-head p{margin:8px 0 0;color:var(--muted);font-size:13px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px} input,select{background:#151720;border:1px solid var(--line);color:white;padding:12px 14px;border-radius:5px;font-size:14px} input{flex:1;min-width:180px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:linear-gradient(150deg,#171923,#0f1016);border:1px solid var(--line);border-radius:9px;overflow:hidden;transition:.2s;position:relative}
+.card:hover{transform:translateY(-5px);border-color:rgba(227,38,54,.7);box-shadow:0 15px 35px rgba(0,0,0,.28)}
+.card.leader{border-color:rgba(227,38,54,.65)}
+.portrait{height:250px;background:#20232c;overflow:hidden;position:relative} .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.portrait:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(10,11,15,.8))}
+.rank{position:absolute;top:12px;left:12px;z-index:1;background:var(--red);font-size:10px;font-weight:900;letter-spacing:1px;padding:7px 9px;border-radius:3px}
+.info{padding:17px} .info h3{margin:0 0 7px;font-size:20px;letter-spacing:1px} .role{font-size:10px;color:#ff6975;letter-spacing:1.5px;font-weight:900}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px} .detail{background:#0a0b10;padding:10px;border-radius:4px} .detail small{display:block;color:var(--muted);font-size:9px;letter-spacing:1px;margin-bottom:5px} .detail b{font-size:14px}
+.about{background:linear-gradient(120deg,rgba(227,38,54,.12),transparent 60%),#11131a;border:1px solid var(--line);border-radius:9px;padding:28px} .about p{color:#c3c4cb;line-height:1.8;margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:12px} footer strong{color:#fff}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.nav{padding:14px} nav a{margin-left:10px;font-size:11px} .brand{font-size:15px} .hero{min-height:370px;padding:70px 18px} .stats{gap:7px;padding:0 12px} .stat{padding:14px 6px} .stat strong{font-size:22px} .stat span{font-size:9px;letter-spacing:1px} section{padding:55px 14px} .section-head{display:block} .grid{grid-template-columns:1fr 1fr;gap:10px} .portrait{height:190px} .info{padding:12px} .info h3{font-size:15px} .role{font-size:8px} .details{gap:6px} .detail{padding:8px} .detail b{font-size:12px}}
+@media(max-width:370px){.grid{grid-template-columns:1fr} .portrait{height:260px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">BURMA<span> TEAM</span> 🇲🇲</div><nav><a href="#home">HOME</a><a href="#members">PLAYERS</a><a href="#about">ABOUT</a></nav></div></header>
+<main>
+<div class="hero" id="home"><div class="hero-inner"><div class="flag">🇲🇲</div><div class="eyebrow">THE OFFICIAL TEAM ROSTER</div><h1>BURMA <span>TEAM</span></h1><p>Meet the players behind the name. Discover our leaders, members and their esports match MVP records.</p><a class="btn" href="#members">MEET THE TEAM ↓</a></div></div>
+<div class="stats"><div class="stat"><strong>10</strong><span>TEAM MEMBERS</span></div><div class="stat"><strong>🇲🇲</strong><span>MYANMAR</span></div><div class="stat"><strong>155</strong><span>TOTAL MVPs</span></div></div>
+<section id="members"><div class="section-head"><div><h2>OUR <span>PLAYERS</span></h2><p>Every player has their own story. This is the Burma Team roster.</p></div></div>
+<div class="controls"><input id="search" type="search" placeholder="Search player name..."><select id="filter"><option value="all">All positions</option><option value="leader">Leaders</option><option value="member">Members</option></select></div>
+<div class="grid" id="grid"></div>
+</section>
+<section id="about"><div class="section-head"><div><h2>ABOUT <span>BURMA TEAM</span></h2><p>One team. One community. 🇲🇲</p></div></div><div class="about"><p>Burma Team is a Myanmar gaming community. This page introduces the team roster, showing each member's in-game name, team position, country, age and MVP esports match count.</p></div></section>
+</main>
+<footer><strong>BURMA TEAM 🇲🇲</strong><br>Official team roster · Built for the community</footer>
+<script>
+const members = [{"name": "BRM ZINKO", "role": "LEADER BURMA", "country": "Myanmar", "age": "17", "mvp": "25", "image": "assets/brm-zinko.jpg", "bio": "The leader of Burma Team."}, {"name": "BRM HAIKAL", "role": "SECOND LEADER BURMA", "country": "Myanmar", "age": "17", "mvp": "23", "image": "assets/brm-haikal.svg", "bio": "Second leader of Burma Team."}, {"name": "BRM MANZ", "role": "THIRD LEADER BURMA", "country": "Myanmar", "age": "18", "mvp": "15", "image": "assets/brm-manz.svg", "bio": "Third leader of Burma Team."}, {"name": "BRM FAIZ", "role": "MEMBER BURMA", "country": "Myanmar", "age": "16", "mvp": "17", "image": "assets/brm-faiz.svg", "bio": "Member of Burma Team."}, {"name": "BRM ARCANINE", "role": "MEMBER BURMA", "country": "Myanmar", "age": "19", "mvp": "10", "image": "assets/brm-arcanine.svg", "bio": "Member of Burma Team."}, {"name": "BRM AMAR", "role": "MEMBER BURMA", "country": "Myanmar", "age": "17", "mvp": "17", "image": "assets/brm-amar.svg", "bio": "Member of Burma Team."}, {"name": "BRM GHOST", "role": "MEMBER BURMA", "country": "Myanmar", "age": "17", "mvp": "10", "image": "assets/brm-ghost.svg", "bio": "Member of Burma Team."}, {"name": "BRM WANZY", "role": "MEMBER BURMA", "country": "Myanmar", "age": "17", "mvp": "19", "image": "assets/brm-wanzy.svg", "bio": "Member of Burma Team."}, {"name": "BRM ZEFOY", "role": "MEMBER BURMA", "country": "Myanmar", "age": "18", "mvp": "10", "image": "assets/brm-zefoy.svg", "bio": "Member of Burma Team."}, {"name": "BRM LITCH", "role": "MEMBER BURMA", "country": "Myanmar", "age": "17", "mvp": "9", "image": "assets/brm-litch.svg", "bio": "Member of Burma Team."}];
+const grid = document.getElementById('grid');
+const search = document.getElementById('search');
+const filter = document.getElementById('filter');
+function render(){
+ const q=search.value.trim().toLowerCase(), f=filter.value;
+ const shown=members.filter(m=>m.name.toLowerCase().includes(q) && (f==='all'||(f==='leader'&&m.role!=='MEMBER BURMA')||(f==='member'&&m.role==='MEMBER BURMA')));
+ grid.innerHTML=shown.map(m=>`<article class="card ${m.role==='LEADER BURMA'?'leader':''}">
+ <div class="portrait"><span class="rank">${m.role}</span><img src="${m.image}" alt="Avatar for ${m.name}"></div>
+ <div class="info"><h3>${m.name}</h3><div class="role">🇲🇲 ${m.role}</div>
+ <div class="details"><div class="detail"><small>FROM</small><b>Myanmar</b></div><div class="detail"><small>AGE</small><b>${m.age}</b></div><div class="detail"><small>ESPORT MVP</small><b>${m.mvp}</b></div><div class="detail"><small>TEAM</small><b>BURMA 🇲🇲</b></div></div></div></article>`).join('');
+}
+search.addEventListener('input',render);filter.addEventListener('change',render);render();
+</script>
+</body></html>
